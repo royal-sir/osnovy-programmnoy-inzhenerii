@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<users>
+    <user>
+        <user_id>1</user_id>
+        <name>Анна</name>
+        <age>28</age>
+        <weight>60</weight>
+        <fitness_level>продвинутый</fitness_level>
+    </user>
+    <user>
+        <user_id>2</user_id>
+        <name>Борис</name>
+        <age>35</age>
+        <weight>82</weight>
+        <fitness_level>средний</fitness_level>
+    </user>
+    <user>
+        <user_id>3</user_id>
+        <name>Григорий</name>
+        <age>42</age>
+        <weight>90</weight>
+        <fitness_level>продвинутый</fitness_level>
+    </user>
+</users>
